@@ -128,13 +128,20 @@
     {
       "archivo": "historia-fondo-panorama-r8.png",
       "sha256": "5c6f028da62bb21922b380e2f2adec0c9a382d62c48da7a2f69e6cf848a77cbd",
-      "decision": "SIN_ESCALA_METRICA",
-      "justificacion": "Ilustración decorativa de fondo; sin medidas ni escala.",
+      "decision": "EXCLUIDA",
+      "justificacion": "Sustituida por historia-fondo-papiro-r9.svg; sin escala métrica.",
       "revision_humana": "PENDIENTE"
     },
     {
       "archivo": "taller-fondo-color-r4.png",
       "sha256": "150253625ed64d475aad3be61011c1a607f0e662a00c0b1d99b29d16477ef1eb",
+      "decision": "SIN_ESCALA_METRICA",
+      "justificacion": "Ilustración decorativa de fondo; sin medidas ni escala.",
+      "revision_humana": "PENDIENTE"
+    },
+    {
+      "archivo": "historia-fondo-papiro-r9.svg",
+      "sha256": "27e68398616ac3139b2f2c29307a3771cb0af44352844118969caf5e4b0c0f75",
       "decision": "SIN_ESCALA_METRICA",
       "justificacion": "Ilustración decorativa de fondo; sin medidas ni escala.",
       "revision_humana": "PENDIENTE"

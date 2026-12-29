@@ -304,18 +304,16 @@
       "archivo": "historia-fondo-panorama-r8.png",
       "sha256": "5c6f028da62bb21922b380e2f2adec0c9a382d62c48da7a2f69e6cf848a77cbd",
       "ids_heredados": [],
-      "uso": "ACTIVA",
-      "dictamen_tecnico": "CANDIDATA_A_REVISION_HUMANA",
+      "uso": "EXCLUIDA_DEL_RECURSO",
+      "dictamen_tecnico": "CONSERVA_SUPERADA",
       "naturaleza": "ILUSTRACION_DECORATIVA_RASTER",
       "procedencia": "Procedencia, autoría y licencia no documentadas en el repositorio; subida a main el 12-10-2026 (commit 1b4b726) («Add files via upload») tras fijarse el manifiesto. Aspecto de ilustración digital; confirmar si es de elaboración propia, generada con IA o de terceros antes de cualquier autorización.",
       "autor_humano_acreditado": null,
       "evidencia_licencia_o_permiso": null,
       "autorizacion_publicacion": "NO_RECIBIDA",
       "publicamente_presente_en_main": true,
-      "referencias_activas": [
-        "historia-fondo.css"
-      ],
-      "observacion_didactica": "Paisaje de pirámides con palmeras y lago junto a útiles de escriba: refuerza la asociación «Egipto = pirámides», ajena a los papiros griegos del Egipto romano que trabaja la sección. Revisar en historia/filología."
+      "referencias_activas": [],
+      "observacion_didactica": "Paisaje de pirámides con palmeras y lago junto a útiles de escriba: refuerza la asociación «Egipto = pirámides», ajena a los papiros griegos del Egipto romano que trabaja la sección. Revisar en historia/filología. Sustituida el 29-12-2026 por PVC-19 (historia-fondo-papiro-r9.svg); su retirada del árbol público requiere decisión de custodia."
     },
     {
       "id": "PVC-18",
@@ -332,6 +330,25 @@
       "publicamente_presente_en_main": true,
       "referencias_activas": [
         "historia-geometria.html"
+      ]
+    },
+    {
+      "id": "PVC-19",
+      "archivo": "historia-fondo-papiro-r9.svg",
+      "sha256": "27e68398616ac3139b2f2c29307a3771cb0af44352844118969caf5e4b0c0f75",
+      "ids_heredados": [
+        "PVC-17"
+      ],
+      "uso": "ACTIVA",
+      "dictamen_tecnico": "CANDIDATA_A_REVISION_HUMANA",
+      "naturaleza": "ILUSTRACION_DECORATIVA_SVG",
+      "procedencia": "Ilustración vectorial de elaboración propia del proyecto (generada con asistencia de IA, Claude, 29-12-2026), sin imágenes de terceros. Escena imaginada: mesa de escriba con un papiro de geometría (rótulos θ y ιβ como en el problema 18 de MPER N.S. 1.1, según Kelly 2026), pluma de caña, paleta de tinta, modelos de cubo y cilindro, y valle del Nilo.",
+      "autor_humano_acreditado": null,
+      "evidencia_licencia_o_permiso": null,
+      "autorizacion_publicacion": "NO_RECIBIDA",
+      "publicamente_presente_en_main": false,
+      "referencias_activas": [
+        "historia-fondo.css"
       ]
     }
   ]
