@@ -262,6 +262,94 @@
       "autorizacion_publicacion": "NO_RECIBIDA",
       "publicamente_presente_en_main": true,
       "referencias_activas": []
+    },
+    {
+      "id": "PVC-15",
+      "archivo": "desarrollo-cubo-5cm.svg",
+      "sha256": "3ea84b8dc686e505bba65f5ef00151a95dc79b9dc6baba782298124994d739af",
+      "ids_heredados": [
+        "P4.4-H4 generar_plantilla_cubo_5cm.py"
+      ],
+      "uso": "ACTIVA",
+      "dictamen_tecnico": "CANDIDATA_A_REVISION_HUMANA",
+      "naturaleza": "ESQUEMA_O_FICHA_CONTEMPORANEA_SVG",
+      "procedencia": "Plantilla recortable de 5 cm con pestañas y caras A-F, generada de forma determinista por el proyecto (P4.4-H4); no incorpora imágenes de terceros",
+      "autor_humano_acreditado": null,
+      "evidencia_licencia_o_permiso": null,
+      "autorizacion_publicacion": "NO_RECIBIDA",
+      "publicamente_presente_en_main": false,
+      "referencias_activas": [
+        "laboratorio-3d.html"
+      ]
+    },
+    {
+      "id": "PVC-16",
+      "archivo": "fuentes/kelly_2026_A26_psi_186_granero.png",
+      "sha256": "8b1f8647f64026ede83d2c0b2926c6e0e7a4363dd4c8923ce0e80cb2f4dcc2af",
+      "ids_heredados": [],
+      "uso": "ACTIVA",
+      "dictamen_tecnico": "CANDIDATA_A_REVISION_HUMANA",
+      "naturaleza": "RECORTE_DE_EDICION_CIENTIFICA_CC_BY",
+      "procedencia": "Recorte de la fig. A.26 de Kelly, T. (2026), Historia Mathematica 75, 103248, https://doi.org/10.1016/j.hm.2026.103248 (licencia CC BY 4.0); edición del diagrama de PSI III 186, no fotografía del papiro",
+      "autor_humano_acreditado": "Kelly, T. (edición científica del diagrama)",
+      "evidencia_licencia_o_permiso": "CC BY 4.0 declarada en la primera página del artículo",
+      "autorizacion_publicacion": "NO_RECIBIDA",
+      "publicamente_presente_en_main": false,
+      "referencias_activas": [
+        "granero-ra.html"
+      ]
+    },
+    {
+      "id": "PVC-17",
+      "archivo": "historia-fondo-panorama-r8.png",
+      "sha256": "5c6f028da62bb21922b380e2f2adec0c9a382d62c48da7a2f69e6cf848a77cbd",
+      "ids_heredados": [],
+      "uso": "EXCLUIDA_DEL_RECURSO",
+      "dictamen_tecnico": "CONSERVA_SUPERADA",
+      "naturaleza": "ILUSTRACION_DECORATIVA_RASTER",
+      "procedencia": "Procedencia, autoría y licencia no documentadas en el repositorio; subida a main el 12-10-2026 (commit 1b4b726) («Add files via upload») tras fijarse el manifiesto. Aspecto de ilustración digital; confirmar si es de elaboración propia, generada con IA o de terceros antes de cualquier autorización.",
+      "autor_humano_acreditado": null,
+      "evidencia_licencia_o_permiso": null,
+      "autorizacion_publicacion": "NO_RECIBIDA",
+      "publicamente_presente_en_main": true,
+      "referencias_activas": [],
+      "observacion_didactica": "Paisaje de pirámides con palmeras y lago junto a útiles de escriba: refuerza la asociación «Egipto = pirámides», ajena a los papiros griegos del Egipto romano que trabaja la sección. Revisar en historia/filología. Sustituida el 29-12-2026 por PVC-19 (historia-fondo-papiro-r9.svg); su retirada del árbol público requiere decisión de custodia."
+    },
+    {
+      "id": "PVC-18",
+      "archivo": "taller-fondo-color-r4.png",
+      "sha256": "150253625ed64d475aad3be61011c1a607f0e662a00c0b1d99b29d16477ef1eb",
+      "ids_heredados": [],
+      "uso": "ACTIVA",
+      "dictamen_tecnico": "CANDIDATA_A_REVISION_HUMANA",
+      "naturaleza": "ILUSTRACION_DECORATIVA_RASTER",
+      "procedencia": "Procedencia, autoría y licencia no documentadas en el repositorio; subida a main el 11-10-2026 (commit ff8cd8f) («Add files via upload») tras fijarse el manifiesto. Aspecto de ilustración digital; confirmar si es de elaboración propia, generada con IA o de terceros antes de cualquier autorización.",
+      "autor_humano_acreditado": null,
+      "evidencia_licencia_o_permiso": null,
+      "autorizacion_publicacion": "NO_RECIBIDA",
+      "publicamente_presente_en_main": true,
+      "referencias_activas": [
+        "historia-geometria.html"
+      ]
+    },
+    {
+      "id": "PVC-19",
+      "archivo": "historia-fondo-papiro-r9.svg",
+      "sha256": "27e68398616ac3139b2f2c29307a3771cb0af44352844118969caf5e4b0c0f75",
+      "ids_heredados": [
+        "PVC-17"
+      ],
+      "uso": "ACTIVA",
+      "dictamen_tecnico": "CANDIDATA_A_REVISION_HUMANA",
+      "naturaleza": "ILUSTRACION_DECORATIVA_SVG",
+      "procedencia": "Ilustración vectorial de elaboración propia del proyecto (generada con asistencia de IA, Claude, 29-12-2026), sin imágenes de terceros. Escena imaginada: mesa de escriba con un papiro de geometría (rótulos θ y ιβ como en el problema 18 de MPER N.S. 1.1, según Kelly 2026), pluma de caña, paleta de tinta, modelos de cubo y cilindro, y valle del Nilo.",
+      "autor_humano_acreditado": null,
+      "evidencia_licencia_o_permiso": null,
+      "autorizacion_publicacion": "NO_RECIBIDA",
+      "publicamente_presente_en_main": false,
+      "referencias_activas": [
+        "historia-fondo.css"
+      ]
     }
   ]
 }

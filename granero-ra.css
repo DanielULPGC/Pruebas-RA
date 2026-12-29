@@ -1,0 +1,84 @@
+/* P4.4-H6 · «El granero del escriba». Basado en la paleta de piramides-historia.css (contrastes WCAG AA). */
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:#f6f8f7;color:#1d343c}
+a{color:#145b80}
+button,textarea,input{font:inherit}
+a:focus-visible,button:focus-visible,textarea:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #bd7600;outline-offset:3px}
+.wrap{max-width:1130px;margin:auto;padding:0 24px}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:9px}
+.skip:focus{left:10px;z-index:5}
+.hero{background:#4a3416;color:#fff;padding:36px 0 29px}
+.eyebrow{font-size:.78rem;letter-spacing:.1em;font-weight:750}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.06;margin:6px 0}
+.hero h1 span{color:#f4c17e}
+.hero p{max-width:790px}
+.links{display:flex;gap:20px;flex-wrap:wrap}
+.hero a,footer a{color:#fff}
+.limite{background:#fff0d9;border-left:5px solid #b97b18;border-radius:8px;padding:16px;margin:25px 0}
+h2{font-size:1.35rem;margin-top:0}
+.panel{background:#fff;border:1px solid #d8e2e4;border-radius:12px;padding:19px;margin:17px 0 22px;box-shadow:0 1px 6px #1c465010}
+.paneles{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.tag{font-size:.75rem;color:#386074;font-weight:850;letter-spacing:.06em;margin:0 0 6px}
+.nota{font-size:.88rem;color:#475c63}
+.metadatos{font-size:.88rem;color:#475c63;font-weight:650}
+figure{margin:0}
+figure img{width:100%;height:auto;border:1px solid #ddd;border-radius:6px;background:#fff}
+figcaption{font-size:.78rem;color:#475c64;margin-top:5px}
+details{margin:12px 0;padding:12px;background:#eff4f5;border-radius:8px;border:1px solid #a8c3ca}
+summary{cursor:pointer;font-weight:650}
+.papiro{margin:0;background:#f7efdd;border-left:5px solid #a77b2c;border-radius:8px;padding:12px 16px;font-family:Georgia,"Times New Roman",serif}
+.papiro p{margin:.4em 0}
+.tarjetas{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px;counter-reset:t}
+.tarjeta{display:grid;grid-template-columns:2.2rem 1fr auto;gap:10px;align-items:center;border:2px solid #c9b48c;background:#fffaf0;border-radius:10px;padding:10px 12px}
+.tarjeta .num{font-weight:800;color:#6a4a12;font-size:1.2rem;text-align:center}
+.tarjeta h3{margin:0;font-size:1rem}
+.tarjeta p{margin:2px 0;font-size:.9rem}
+.tarjeta .fecha{font-weight:700;color:#5b3e0c}
+.tarjeta .mover{display:flex;flex-direction:column;gap:4px}
+.tarjeta .mover button{border:1px solid #8a6a2f;background:#fff;color:#4a3416;border-radius:6px;padding:4px 10px;cursor:pointer;font-size:.85rem}
+.tarjeta .mover button:disabled{opacity:.45;cursor:not-allowed}
+.tarjeta.bien{border-color:#2d7a4f;background:#eef8f1}
+.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+.actions button{border:0;border-radius:8px;cursor:pointer;padding:12px 17px;background:#155a7d;color:#fff;font-weight:700}
+.actions .secondary{background:#e5edf0;color:#153d4b}
+.feedback{padding:15px;border-left:4px solid #157694;background:#e8f3f5;border-radius:7px}
+.feedback.error{background:#fff0df;border-color:#bb7c25}
+.pregunta fieldset{border:1px solid #b5c9d0;border-radius:9px;display:grid;gap:6px;margin:16px 0 6px}
+.pregunta legend{font-weight:700;padding:0 4px}
+.pregunta label{display:block;padding:8px;border-radius:7px;cursor:pointer}
+.pregunta label:has(input:checked){background:#e5f0f4}
+.pregunta input{margin-right:10px;accent-color:#155a7d}
+.selector{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.selector button{border:2px solid #a3b9c2;background:#fff;padding:11px 14px;border-radius:9px;cursor:pointer;color:#173b49;font-weight:700;flex:1;min-width:200px;text-align:left}
+.selector [aria-pressed=true]{background:#175a78;border-color:#175a78;color:#fff}
+.visor{height:340px;background:#ecf1f2;border-radius:8px;overflow:hidden}
+.visor model-viewer{width:100%;height:100%}
+.poster{display:flex;height:100%;align-items:center;justify-content:center;padding:18px;text-align:center}
+.ar-button{position:absolute;right:12px;bottom:12px;border:0;border-radius:999px;background:#155a7d;color:#fff;font-weight:700;padding:10px 16px;cursor:pointer}
+.seguridad{background:#fdf3e1;border:1px solid #d9a84f;border-radius:8px;padding:12px;font-size:.92rem}
+.estimacion{margin-top:16px}
+.estimacion label,.panel>label{display:block;font-weight:650;margin:12px 0 6px}
+input{border:1px solid #90aab7;border-radius:7px;padding:10px;background:#fff;color:#193f50;max-width:10rem}
+textarea{width:100%;min-height:70px;border:1px solid #9bb3bb;border-radius:7px;padding:12px;color:#1d343c}
+.pasos{padding-left:1.4rem;display:grid;gap:10px}
+.pasos li{padding:6px 0}
+.pasos label{font-weight:600}
+.pasos .fila{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:4px}
+.pasos .fila button{border:0;border-radius:8px;cursor:pointer;padding:9px 14px;background:#155a7d;color:#fff;font-weight:700}
+.pasos .estado{font-weight:700}
+.pasos .ok{color:#1f6b42}
+.pasos .ko{color:#8a4b00}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ficha{background:#f8f5ee;border:1px solid #e0d3b8;border-radius:10px;padding:12px}
+.ficha h3{margin:0 0 6px;font-size:1.02rem}
+.tabla-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:.95rem}
+caption{text-align:left;font-weight:700;margin-bottom:6px}
+th,td{border:1px solid #c9d6da;padding:8px;text-align:left;vertical-align:top}
+thead th{background:#eaf1f3}
+tbody th{background:#f6f9fa}
+.fuentes{font-size:.9rem}
+footer{background:#4a3416;color:#fff;padding:22px 0;margin-top:32px}
+@media(max-width:785px){.paneles,.tres{grid-template-columns:1fr}.visor{height:280px}.panel{padding:15px}.wrap{padding:0 14px}.tarjeta{grid-template-columns:1.8rem 1fr}.tarjeta .mover{grid-column:1/-1;flex-direction:row}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

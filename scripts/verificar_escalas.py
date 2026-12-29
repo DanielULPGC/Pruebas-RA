@@ -117,13 +117,14 @@ def inspect(root):
     for entry in registry['imagenes']:
         if hashlib.sha256((root / entry['archivo']).read_bytes()).hexdigest() != entry['sha256']:
             raise ValueError('Imagen modificada: ' + entry['archivo'])
-        if entry['decision'] not in {'PLANTILLA_FISICA_3_CM', 'COTAS_EJEMPLO_SIN_ESCALA', 'SIN_ESCALA_METRICA', 'EXCLUIDA'}:
+        if entry['decision'] not in {'PLANTILLA_FISICA_3_CM', 'PLANTILLA_FISICA_5_CM', 'COTAS_EJEMPLO_SIN_ESCALA', 'SIN_ESCALA_METRICA', 'EXCLUIDA'}:
             raise ValueError('Decisión visual no admitida')
         if entry['archivo'].endswith('.webp') and entry['decision'] != 'EXCLUIDA':
             raise ValueError('Raster excluido con escala nueva')
         source = next(v for v in visual if v['archivo'] == entry['archivo'])
         decision = ('EXCLUIDA' if source['uso'] != 'ACTIVA' else
                     'PLANTILLA_FISICA_3_CM' if entry['archivo'] == 'desarrollo-cubo.svg' else
+                    'PLANTILLA_FISICA_5_CM' if entry['archivo'] == 'desarrollo-cubo-5cm.svg' else  # integración H5 (laboratorio 3D)
                     'COTAS_EJEMPLO_SIN_ESCALA' if entry['archivo'] == 'ilustraciones/auditoria_volumen_piramide.svg' else
                     'SIN_ESCALA_METRICA')
         if entry['decision'] != decision:

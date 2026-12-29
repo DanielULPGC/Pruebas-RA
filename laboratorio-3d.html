@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#103c53">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Laboratorio 3D de Educación Primaria: caras, aristas y vértices de los poliedros, plegado del cubo en tres dimensiones y diferencia entre altura, arista lateral y altura de una cara.">
+<title>Laboratorio 3D · Geometría en tus manos</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="laboratorio-3d.css">
+<!-- three.js 0.183.2 (MIT), autoalojado en vendor/three: sin peticiones a servidores de terceros. -->
+<script type="module" src="laboratorio-3d.mjs"></script>
+</head>
+<body>
+<a class="salto" href="#laboratorio">Saltar al laboratorio</a>
+<header class="cabecera">
+ <div class="ancho">
+  <nav class="migas" aria-label="Navegación"><a href="index.html">← Catálogo 3D y RA</a> · <a href="cubo-interactivo.html">Desarrollo plano del cubo</a> · <a href="piramides-historia.html">Pirámides del papiro</a></nav>
+  <p class="sobre">GEOMETRÍA EN TUS MANOS · LABORATORIO 3D · P4.5.4-C · módulo H5</p>
+  <h1>Mira dentro <span>del sólido</span></h1>
+  <p>Recorre una a una las caras, las aristas y los vértices; pliega un cubo en tres dimensiones y distingue la altura de una pirámide de sus aristas inclinadas.</p>
+ </div>
+</header>
+<main class="ancho" id="laboratorio">
+ <aside class="limite"><strong>Exploración 3D en pantalla, sin realidad aumentada.</strong> La RA sigue disponible solo en el <a href="index.html">catálogo</a> y continúa pendiente de ensayo en dispositivos físicos (P5: NO-GO). Todas las tareas pueden hacerse también con los botones y las descripciones escritas, sin usar el dibujo 3D.</aside>
+ <p id="aviso-webgl" class="aviso-webgl" role="status" hidden>Este navegador no puede mostrar gráficos 3D (WebGL). Puedes completar las actividades con los botones, las descripciones escritas, la <a href="desarrollo-cubo-5cm.svg">plantilla recortable</a> y sólidos físicos.</p>
+
+ <nav class="indice" aria-label="Actividades del laboratorio"><a href="#elementos">1 · Caras, aristas y vértices</a><a href="#plegado">2 · Del plano al cubo en 3D</a><a href="#alturas">3 · Altura, arista y altura de una cara</a></nav>
+
+ <section class="tarjeta" id="elementos" aria-labelledby="tit-elementos">
+  <h2 id="tit-elementos">1 · Caras, aristas y vértices</h2>
+  <p>Elige un poliedro y lo que quieres contar. <strong>Antes de recorrerlo, escribe tu predicción</strong>; después avanza elemento a elemento y comprueba.</p>
+  <div class="dos">
+   <div class="lienzo-wrap">
+    <canvas id="lienzo-elementos" tabindex="0" role="img" aria-label="Cubo en tres dimensiones" aria-describedby="ayuda-giro"></canvas>
+    <div class="giro" role="group" aria-label="Girar la vista del sólido">
+     <button type="button" data-giro="izq" data-lienzo="elementos" aria-label="Girar a la izquierda">⟲</button><button type="button" data-giro="der" data-lienzo="elementos" aria-label="Girar a la derecha">⟳</button><button type="button" data-giro="arriba" data-lienzo="elementos" aria-label="Ver desde más arriba">▲</button><button type="button" data-giro="abajo" data-lienzo="elementos" aria-label="Ver desde más abajo">▼</button><button type="button" data-giro="cerca" data-lienzo="elementos" aria-label="Acercar">+</button><button type="button" data-giro="lejos" data-lienzo="elementos" aria-label="Alejar">−</button><button type="button" data-giro="inicio" data-lienzo="elementos">Vista inicial</button>
+    </div>
+    <p class="nota" id="ayuda-giro">Arrastra sobre el dibujo para girarlo o, con el dibujo seleccionado, usa las flechas del teclado y las teclas + y −.</p>
+   </div>
+   <div class="controles">
+    <fieldset><legend>Poliedro</legend><div class="botonera" id="selector-solido"></div></fieldset>
+    <fieldset><legend>¿Qué quieres recorrer?</legend><div class="botonera" role="group" aria-label="Elemento">
+     <button type="button" data-modo="cara" aria-pressed="true">Caras</button><button type="button" data-modo="arista" aria-pressed="false">Aristas</button><button type="button" data-modo="vertice" aria-pressed="false">Vértices</button></div></fieldset>
+    <div class="prediccion"><label for="prediccion">Mi predicción: ¿cuántas <span id="nombre-elemento">caras</span> tiene?</label><div class="fila"><input id="prediccion" type="number" min="0" max="50" step="1" inputmode="numeric"><button type="button" id="comprobar-prediccion">Comprobar</button></div><p id="feedback-prediccion" class="feedback" role="status" aria-live="polite"></p></div>
+    <div class="recorrido" role="group" aria-label="Recorrer elementos"><button type="button" id="anterior">← Anterior</button><button type="button" id="siguiente">Siguiente →</button></div>
+    <p class="descripcion" id="descripcion-elemento" aria-live="polite"></p>
+    <p class="progreso" id="progreso"></p>
+    <p class="oculto" id="aviso-oculto" aria-live="polite"></p>
+    <div class="opciones"><label><input type="checkbox" id="transparente"> Hacer transparentes las caras (ver lo que queda detrás)</label><label><input type="checkbox" id="numeros" checked> Mostrar números de los vértices</label></div>
+    <details><summary>Para saber más: una regularidad de los poliedros</summary><p>En todos estos poliedros se cumple: <strong>vértices − aristas + caras = 2</strong> (relación de Euler para poliedros convexos). <span id="euler"></span> Compruébalo con otros cuerpos de tu entorno.</p></details>
+   </div>
+  </div>
+ </section>
+
+ <section class="tarjeta" id="plegado" aria-labelledby="tit-plegado">
+  <h2 id="tit-plegado">2 · Del plano al cubo en 3D</h2>
+  <p>Seis cuadrados de 5 cm, con la misma rotulación que la <a href="desarrollo-cubo-5cm.svg">plantilla recortable</a>. Pliega poco a poco y gira el modelo: ¿qué cara queda enfrente de A?</p>
+  <div class="dos">
+   <div class="lienzo-wrap">
+    <canvas id="lienzo-plegado" tabindex="0" role="img" aria-label="Desarrollo plano del cubo, sin plegar" aria-describedby="ayuda-giro"></canvas>
+    <div class="giro" role="group" aria-label="Girar la vista del desarrollo">
+     <button type="button" data-giro="izq" data-lienzo="plegado" aria-label="Girar a la izquierda">⟲</button><button type="button" data-giro="der" data-lienzo="plegado" aria-label="Girar a la derecha">⟳</button><button type="button" data-giro="arriba" data-lienzo="plegado" aria-label="Ver desde más arriba">▲</button><button type="button" data-giro="abajo" data-lienzo="plegado" aria-label="Ver desde más abajo">▼</button><button type="button" data-giro="inicio" data-lienzo="plegado">Vista inicial</button>
+    </div>
+   </div>
+   <div class="controles">
+    <label for="control-plegado">Plegado: <output id="valor-plegado" for="control-plegado">0 %</output></label>
+    <input type="range" id="control-plegado" min="0" max="100" step="1" value="0">
+    <div class="botonera"><button type="button" data-plegar="0">Desplegar</button><button type="button" data-plegar="50">A medio plegar</button><button type="button" data-plegar="100">Plegar por completo</button></div>
+    <p class="descripcion" id="descripcion-plegado" aria-live="polite"></p>
+    <p class="nota">Las caras son superficies matemáticas sin grosor; en el recortable, la cartulina sí lo tiene. Los retos de caras opuestas y de volumen están en el <a href="cubo-interactivo.html">laboratorio del cubo</a>.</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="tarjeta" id="alturas" aria-labelledby="tit-alturas">
+  <h2 id="tit-alturas">3 · Altura, arista y altura de una cara</h2>
+  <p>Pirámide de base cuadrada de <strong>6 cm</strong> de lado y <strong>10 cm</strong> de altura, los mismos datos escolares de la guía de pilotaje. Activa cada segmento y compara sus longitudes.</p>
+  <div class="dos">
+   <div class="lienzo-wrap">
+    <canvas id="lienzo-alturas" tabindex="0" role="img" aria-label="Pirámide cuadrangular transparente" aria-describedby="ayuda-giro"></canvas>
+    <div class="giro" role="group" aria-label="Girar la vista de la pirámide">
+     <button type="button" data-giro="izq" data-lienzo="alturas" aria-label="Girar a la izquierda">⟲</button><button type="button" data-giro="der" data-lienzo="alturas" aria-label="Girar a la derecha">⟳</button><button type="button" data-giro="arriba" data-lienzo="alturas" aria-label="Ver desde más arriba">▲</button><button type="button" data-giro="abajo" data-lienzo="alturas" aria-label="Ver desde más abajo">▼</button><button type="button" data-giro="inicio" data-lienzo="alturas">Vista inicial</button>
+    </div>
+   </div>
+   <div class="controles">
+    <fieldset><legend>Segmentos visibles</legend>
+     <label class="seg"><input type="checkbox" id="ver-altura" checked> <span class="muestra m-altura" aria-hidden="true"></span> <strong>Altura</strong> (perpendicular a la base, línea continua): <span id="long-altura"></span></label>
+     <label class="seg"><input type="checkbox" id="ver-arista"> <span class="muestra m-arista" aria-hidden="true"></span> <strong>Arista lateral</strong> (inclinada, línea discontinua larga): <span id="long-arista"></span></label>
+     <label class="seg"><input type="checkbox" id="ver-cara"> <span class="muestra m-cara" aria-hidden="true"></span> <strong>Altura de una cara</strong> (dentro del triángulo, puntos): <span id="long-cara"></span></label>
+    </fieldset>
+    <fieldset class="reto"><legend>Reto: ordena de menor a mayor</legend>
+     <label><input type="radio" name="orden" value="a"> altura &lt; altura de la cara &lt; arista lateral</label>
+     <label><input type="radio" name="orden" value="b"> arista lateral &lt; altura &lt; altura de la cara</label>
+     <label><input type="radio" name="orden" value="c"> las tres miden lo mismo</label>
+     <button type="button" id="comprobar-orden">Comprobar</button>
+     <p id="feedback-orden" class="feedback" role="status" aria-live="polite"></p>
+    </fieldset>
+    <p class="nota">Para el volumen (área de la base × altura ÷ 3) se usa la <strong>altura perpendicular</strong>: 36 × 10 ÷ 3 = 120 cm³. En la edición de Kelly (fig. A.8) del problema 18, los numerales θ (9) acompañan a las aristas inclinadas; Kelly sugiere que un trazo interior podría ser «la altura del triángulo», es decir, de una cara. Más información en <a href="piramides-historia.html">Las pirámides del papiro</a>.</p>
+   </div>
+  </div>
+ </section>
+</main>
+<footer class="pie"><div class="ancho">Geometría en tus manos · P4.5.4-C · módulo H5 · Laboratorio 3D local, sin envío de datos · P5 NO-GO · <a href="auditoria-pilotaje.html">Guía de pilotaje</a></div></footer>
+</body>
+</html>

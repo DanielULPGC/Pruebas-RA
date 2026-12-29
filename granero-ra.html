@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Situación de aprendizaje de Conocimiento del Medio (4.º de Primaria): el granero del escriba, fuentes de la Edad Antigua, realidad aumentada a escala real y huella canaria.">
+<title>¿Cuánto grano cabe? El granero del escriba · P4.5.4-C · módulo H6</title>
+<link rel="stylesheet" href="granero-ra.css">
+<!-- model-viewer 4.3.1 (Apache-2.0) autoalojado: sin peticiones a servidores de terceros. -->
+<script type="module" src="vendor/model-viewer-4.3.1.min.js"></script>
+<script type="module" src="granero-ra.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#taller">Saltar a la actividad</a>
+<header class="hero"><div class="wrap">
+  <p class="eyebrow">CONOCIMIENTO DEL MEDIO · 4.º DE PRIMARIA · P4.5.4-C · módulo H6</p>
+  <h1>¿Cuánto grano <span>cabe</span>?</h1>
+  <p>Investiga cómo calculaba un escriba de Egipto el grano de un granero, colócalo a tamaño real con realidad aumentada y compáralo con un granero de Gran Canaria.</p>
+  <div class="links"><a href="index.html">Catálogo de figuras</a><a href="historia-geometria.html">El taller del escriba</a><a href="piramides-historia.html">Las pirámides del papiro</a></div>
+</div></header>
+
+<main class="wrap" id="taller">
+<aside class="limite"><strong>Recurso experimental, sin RA verificada en dispositivos reales.</strong> Los modelos 3D son elaboraciones didácticas actuales, no reconstrucciones arqueológicas. La página no guarda ni envía nada; la cámara solo se usa si pulsas «Ver en mi entorno», y la gestiona el sistema del dispositivo. P5: NO-GO.</aside>
+
+<section class="panel" id="tiempo" aria-labelledby="t-tiempo">
+  <h2 id="t-tiempo">1. ¿Cuándo? Ordena las fuentes en el tiempo</h2>
+  <p>Estas cinco huellas del pasado tienen que ver con medir o guardar grano. Ordénalas de la más antigua (arriba) a la más reciente (abajo) con los botones «Subir» y «Bajar».</p>
+  <ol class="tarjetas" id="lista-tiempo" aria-describedby="ayuda-tiempo"></ol>
+  <p class="nota" id="ayuda-tiempo">a. C. significa «antes de Cristo»: cuanto más grande es el número, más antiguo es. d. C. significa «después de Cristo».</p>
+  <div class="actions"><button type="button" id="comprobar-orden">Comprobar el orden</button><button type="button" class="secondary" id="reiniciar-orden">Volver a empezar</button></div>
+  <p class="feedback" id="resultado-orden" role="status" aria-live="polite" hidden></p>
+  <div class="pregunta" data-pregunta="distancia"></div>
+  <div class="pregunta" data-pregunta="simultaneo"></div>
+</section>
+
+<section class="panel" id="fuente" aria-labelledby="t-fuente">
+  <h2 id="t-fuente">2. ¿Qué dice la fuente? El problema 41 del papiro Rhind</h2>
+  <div class="paneles">
+    <article>
+      <p class="tag">FUENTE ESCRITA · TRADUCCIÓN ADAPTADA</p>
+      <blockquote class="papiro" id="texto-rhind">
+        <p>Ejemplo de cómo calcular un granero redondo de 9 de diámetro y 10 de altura.</p>
+        <p>Quita la novena parte de 9, es decir, 1; queda 8. Multiplica 8 por 8: da 64. Multiplica 64 por 10: da 640 codos cúbicos.</p>
+        <p>Añádele su mitad: da 960, lo que cabe en khar. Toma la vigésima parte de 960, es decir, 48: caben 4800 hekat de grano.</p>
+      </blockquote>
+      <p class="nota">Traducción propia al español a partir de la versión inglesa de Chace (1927, p. 86); no se ha traducido directamente del egipcio. El <strong>khar</strong> y el <strong>hekat</strong> eran medidas egipcias de capacidad para el grano.</p>
+    </article>
+    <article>
+      <p class="tag">OTRO GRANERO, OTRA ÉPOCA · EDICIÓN CIENTÍFICA</p>
+      <figure>
+        <img src="fuentes/kelly_2026_A26_psi_186_granero.png" width="870" height="425" alt="Dos versiones de un mismo dibujo antiguo: una figura ovalada de base plana con una línea vertical en el centro, la letra griega lambda debajo y una cifra griega dentro">
+        <figcaption>Dibujo del granero del papiro griego PSI III 186 (siglos III-IV d. C.), en la edición de Kelly (2026, fig. A.26), CC BY 4.0. Izquierda: trazo conservado; derecha: versión completada.</figcaption>
+      </figure>
+      <details><summary>¿Qué se ve en el dibujo?</summary><p>La letra λ, debajo, es el número 30 escrito a la griega: la profundidad del granero. En el centro está el resultado, el grano que cabe, en artabas (otra medida de grano). El problema lo calcula como un cilindro, pero el dibujo parece un granero en forma de colmena, visto de lado. Es la interpretación más probable según Kelly, no una certeza.</p></details>
+    </article>
+  </div>
+  <div class="pregunta" data-pregunta="tipoFuente"></div>
+  <div class="pregunta" data-pregunta="paraQue"></div>
+</section>
+
+<section class="panel" id="ra" aria-labelledby="t-ra">
+  <h2 id="t-ra">3. ¿Cómo de grande era? El granero a tamaño real</h2>
+  <div class="selector" role="group" aria-label="Elige el modelo">
+    <button type="button" data-modelo="codo" aria-pressed="true">Un codo cúbico <small>(aula)</small></button>
+    <button type="button" data-modelo="rhind" aria-pressed="false">Granero del problema 41 <small>(patio)</small></button>
+    <button type="button" data-modelo="colmena" aria-pressed="false">Forma de colmena <small>(patio)</small></button>
+  </div>
+  <div class="paneles visor-bloque">
+    <div class="visor">
+      <model-viewer id="visor-granero" src="modelos_glb_h6/granero_codo_cubico.glb" alt="Cubo de un codo de arista, unos 52 centímetros, de color arena" camera-controls ar ar-modes="webxr scene-viewer quick-look" ar-placement="floor" ar-scale="fixed" environment-image="neutral" shadow-intensity="0.6" camera-orbit="35deg 70deg auto" touch-action="pan-y" loading="eager">
+        <button slot="ar-button" class="ar-button" type="button">Ver en mi entorno (RA)</button>
+        <div slot="poster" class="poster">Si no se carga el visor 3D, utiliza la descripción escrita del modelo.</div>
+      </model-viewer>
+    </div>
+    <div>
+      <h3 id="titulo-modelo">Un codo cúbico</h3>
+      <p id="texto-modelo">Cubo de 1 codo de arista (unos 52 cm).</p>
+      <p class="metadatos" id="lugar-modelo">Para usar en: el aula</p>
+      <div class="seguridad"><strong>Antes de salir al patio:</strong> trabajad en parejas, una persona mira la pantalla y la otra vigila el camino; no camines hacia atrás mirando el móvil; mantened la distancia con otros grupos. El tamaño en RA es aproximado: depende del dispositivo.</div>
+    </div>
+  </div>
+  <div class="estimacion">
+    <label for="columnas">Mira la columna azul (1,30 m, como tú). ¿Cuántas columnas, una encima de otra, harían falta para llegar a lo alto del granero del problema 41?</label>
+    <input id="columnas" inputmode="numeric" autocomplete="off" aria-describedby="res-columnas">
+    <div class="actions"><button type="button" id="comprobar-columnas">Comprobar</button></div>
+    <p class="feedback" id="res-columnas" role="status" aria-live="polite" hidden></p>
+  </div>
+</section>
+
+<section class="panel" id="calculo" aria-labelledby="t-calculo">
+  <h2 id="t-calculo">4. Calcula como el escriba</h2>
+  <p>Sigue los pasos del problema 41. Escribe cada resultado y comprueba.</p>
+  <ol class="pasos" id="pasos"></ol>
+  <p class="feedback" id="res-pasos" role="status" aria-live="polite" hidden></p>
+  <details class="saber-mas"><summary>Para saber más</summary><p>Hoy calcularíamos el volumen de este cilindro con otra fórmula y obtendríamos unos 636 codos cúbicos: casi lo mismo que los 640 del escriba. Su regla era una aproximación muy buena. Y si el granero tenía forma de colmena, el cilindro del cálculo era un poco más grande que el granero real: el escriba simplificaba la forma para poder calcular.</p></details>
+</section>
+
+<section class="panel" id="personas" aria-labelledby="t-personas">
+  <h2 id="t-personas">5. ¿Quién trabajaba con el grano?</h2>
+  <div class="tres">
+    <article class="ficha"><h3>Escribas</h3><p>Sabían leer, escribir y calcular. Medían, anotaban y llevaban las cuentas del grano y del trabajo. El papiro Rhind lo copió un escriba llamado Ahmes.</p></article>
+    <article class="ficha"><h3>Trabajadores de las obras</h3><p>Los papiros Reisner anotan las medidas de una obra y registros de quienes trabajaban en ella y de su pago.</p></article>
+    <article class="ficha"><h3>¿Y quién sembraba, molía y cocía?</h3><p>Estas fuentes no nos lo cuentan. Para saber qué hacían las mujeres y los hombres con el grano, habría que buscar otras fuentes: pinturas, objetos o textos diferentes.</p></article>
+  </div>
+  <label for="otra-fuente">¿Qué fuente buscarías tú para averiguarlo? ¿Por qué?</label>
+  <textarea id="otra-fuente" rows="2" placeholder="Buscaría… porque…"></textarea>
+</section>
+
+<section class="panel" id="canarias" aria-labelledby="t-canarias">
+  <h2 id="t-canarias">6. Una huella en Canarias: el Cenobio de Valerón</h2>
+  <p>En Santa María de Guía (Gran Canaria) se conserva el <strong>Cenobio de Valerón</strong>, un granero colectivo de la sociedad indígena de la isla. Dentro de una gran cueva natural se excavaron muchos silos en la roca, en varios niveles. Según las dataciones publicadas por el Cabildo de Gran Canaria, se usó entre los siglos XII y XV. Se cree que cada grupo familiar tenía uno o varios silos, aunque algunas ideas sobre cómo se organizaba siguen siendo hipótesis.</p>
+  <div class="tabla-wrap"><table>
+    <caption>Dos sociedades, la misma necesidad</caption>
+    <thead><tr><th scope="col">Pregunta</th><th scope="col">Egipto antiguo (papiros)</th><th scope="col">Gran Canaria indígena (Valerón)</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">¿Dónde guardaban el grano?</th><td>En graneros redondos o rectangulares</td><td>En silos excavados en la roca de una cueva</td></tr>
+      <tr><th scope="row">¿Qué fuente lo cuenta?</th><td>Fuentes escritas: problemas en papiros</td><td>Fuente patrimonial: el propio yacimiento y los objetos hallados</td></tr>
+      <tr><th scope="row">¿Para qué?</th><td colspan="2">Para guardar alimento y poder comer todo el año, también en épocas malas</td></tr>
+    </tbody>
+  </table></div>
+  <p class="nota"><strong>Cuidado al comparar:</strong> son sociedades de lugares y épocas distintos, sin relación entre ellas. Compararlas sirve para ver soluciones diferentes a una misma necesidad.</p>
+  <label for="comparacion">¿En qué se parecen y en qué se diferencian los dos graneros?</label>
+  <textarea id="comparacion" rows="2" placeholder="Se parecen en… Se diferencian en…"></textarea>
+</section>
+
+<section class="panel" id="cuaderno" aria-labelledby="t-cuaderno">
+  <h2 id="t-cuaderno">7. Cuaderno de investigación</h2>
+  <label for="aprendido">¿Qué has aprendido sobre por qué se guardaba y se medía el grano?</label>
+  <textarea id="aprendido" rows="3" placeholder="He aprendido que…"></textarea>
+  <p class="nota">Tus notas solo están en esta página: se pierden al cerrarla y únicamente salen de ella si pulsas «Descargar». No escribas nombres ni datos personales.</p>
+  <div class="actions"><button type="button" id="descargar">Descargar cuaderno (TXT)</button><button type="button" class="secondary" id="mostrar-texto">Mostrar texto para copiar</button><button type="button" class="secondary" id="borrar">Borrar notas</button></div>
+  <p id="mensaje-cuaderno" role="status" aria-live="polite"></p>
+  <div id="copia-panel" hidden><label for="texto-copiable">Texto del cuaderno</label><textarea id="texto-copiable" rows="10" readonly></textarea></div>
+</section>
+
+<section class="panel fuentes" id="fuentes" aria-labelledby="t-fuentes">
+  <h2 id="t-fuentes">8. Fuentes y límites (para docentes)</h2>
+  <ul>
+    <li>Chace, A. B. (1927). <em>The Rhind Mathematical Papyrus</em> (vol. 1). Mathematical Association of America. Problema 41, p. 86 (traducción española propia, adaptada).</li>
+    <li>Kelly, T. (2026). Diagrams in ancient Greek practical mathematics. <em>Historia Mathematica, 75</em>, 103248. <a href="https://doi.org/10.1016/j.hm.2026.103248" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.hm.2026.103248</a>. PSI III 186: apéndice A.6 y fig. A.26 (CC BY 4.0).</li>
+    <li>Rossi, C. e Imhausen, A. (2009). Architecture and mathematics in the time of Senusret I: Sections G, H and I of Papyrus Reisner I. En S. Ikram y A. Dodson (Eds.), <em>Beyond the horizon: Studies in Egyptian art, archaeology and history in honour of Barry J. Kemp</em>. El Cairo (editorial y páginas pendientes de verificar).</li>
+    <li>Imhausen, A. (2016). <em>Mathematics in ancient Egypt: A contextual history</em>. Princeton University Press.</li>
+    <li>Cenobio de Valerón: ficha de yacimiento de la base de dataciones del Cabildo de Gran Canaria (siglos XII-XV) y bibliografía arqueológica de la ULPGC citada en la guía docente.</li>
+  </ul>
+  <p><strong>Límites:</strong> el codo se redondea a 52,5 cm (su medida varió); las fechas son aproximadas; la forma de colmena es genérica; la equivalencia entre la regla del escriba y la fórmula actual es una comparación nuestra, no del papiro. La RA no se ha probado todavía en Android, iPhone ni iPad reales, ni con alumnado.</p>
+</section>
+</main>
+<footer><div class="wrap"><a href="index.html">Geometría en tus manos</a> · <a href="historia-geometria.html">El taller del escriba</a> · <a href="diagnostico.html">Diagnóstico del dispositivo</a> · P4.5.4-C · módulo H6 · P5 NO-GO</div></footer>
+</body>
+</html>

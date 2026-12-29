@@ -1,7 +1,8 @@
-/* R8: ilustración didáctica contemporánea; escena imaginativa, no reconstrucción documentada. */
+/* R9: ilustración vectorial propia (mesa de escriba con papiro de geometría y valle del Nilo); sustituye a la R8,
+   cuyo paisaje de pirámides reforzaba el estereotipo «Egipto = pirámides». Escena imaginada, no reconstrucción documentada. */
 #historia.historia-seccion {
  background-color:#fff6df;
- background-image:linear-gradient(90deg,rgba(255,249,232,.94) 0%,rgba(255,249,232,.88) 42%,rgba(255,249,232,0) 65%),url("historia-fondo-panorama-r8.png");
+ background-image:linear-gradient(90deg,rgba(255,249,232,.94) 0%,rgba(255,249,232,.88) 42%,rgba(255,249,232,0) 65%),url("historia-fondo-papiro-r9.svg");
  background-position:center,right center;
  background-size:cover,cover;
  background-repeat:no-repeat;
@@ -14,5 +15,5 @@
 @media (max-width:760px) {
  #historia.historia-seccion {background-image:none;padding-bottom:0;}
  #historia .historia-intro {width:100%;max-width:none;}
- #historia.historia-seccion::after {content:"";display:block;width:100%;aspect-ratio:3 / 1;margin-top:20px;background:url("historia-fondo-panorama-r8.png") center / contain no-repeat;}
+ #historia.historia-seccion::after {content:"";display:block;width:100%;aspect-ratio:3 / 1;margin-top:20px;background:url("historia-fondo-papiro-r9.svg") center / contain no-repeat;}
 }

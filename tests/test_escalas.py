@@ -31,7 +31,7 @@ class ScaleTests(unittest.TestCase):
     def test_current_dimensions_and_print_geometry(self):
         result = scales.inspect(self.root)
         self.assertEqual(result['control_metrico_local'], 'PASS')
-        self.assertEqual((result['modelos_glb'], result['imagenes']), (11, 14))
+        self.assertEqual((result['modelos_glb'], result['imagenes']), (11, 19))  # integración H5-H6, reconciliación de main y fondo R9: cinco imágenes nuevas
         self.assertEqual(result['validacion_ra_fisica'], 'PENDIENTE')
 
     def test_wrong_catalog_dimensions_are_rejected_even_when_js_agrees(self):

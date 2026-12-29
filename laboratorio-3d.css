@@ -1,0 +1,58 @@
+:root{color-scheme:light;--tinta:#163344;--suave:#435c68;--azul:#12647c;--oscuro:#103c53;--fondo:#f5f7f7;--linea:#d3dee1;--foco:#a64417;--naranja:#f7c476;--altura:#c2410c;--arista:#6d28d9;--cara:#0f766e}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+a{color:#0f5a78}
+button,input{font:inherit}
+button{cursor:pointer}
+a:focus-visible,button:focus-visible,input:focus-visible,canvas:focus-visible,summary:focus-visible{outline:3px solid var(--foco);outline-offset:3px}
+.salto{position:absolute;left:-9999px;top:0;background:#fff;padding:10px;z-index:9}
+.salto:focus{left:12px}
+.ancho{max-width:1140px;margin:0 auto;padding:0 20px}
+.cabecera{background:linear-gradient(114deg,#0d3146,#1f6c78);color:#fff;padding:26px 0 30px}
+.cabecera a{color:#fff}
+.migas{font-size:.92rem}
+.sobre{font-size:.75rem;letter-spacing:.1em;font-weight:800;color:#bdedf1;margin:18px 0 4px}
+.cabecera h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.08;letter-spacing:-.03em;margin:0 0 8px}
+.cabecera h1 span{color:var(--naranja)}
+.cabecera p{max-width:760px;margin:0}
+.limite{background:#fff2dc;border-left:5px solid #b47714;border-radius:9px;padding:14px 16px;margin:22px 0}
+.aviso-webgl{background:#fde8e8;border-left:5px solid #a12b2b;border-radius:9px;padding:14px 16px}
+.indice{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+.indice a{background:#fff;border:1px solid var(--linea);border-radius:999px;padding:7px 14px;text-decoration:none;font-weight:650}
+.tarjeta{background:#fff;border:1px solid var(--linea);border-radius:15px;padding:20px;margin:0 0 22px;box-shadow:0 5px 22px rgba(14,54,69,.04)}
+.tarjeta h2{margin:0 0 6px;font-size:1.4rem}
+.dos{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px;align-items:start;margin-top:14px}
+.lienzo-wrap canvas{display:block;width:100%;height:380px;border-radius:12px;background:linear-gradient(180deg,#eef5f6,#dde9ec);touch-action:pan-y;cursor:grab}
+.giro{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.giro button{min-width:44px;min-height:44px;border:1px solid #9fb6be;background:#fff;border-radius:9px;color:var(--tinta);font-weight:700}
+.controles fieldset{border:1px solid var(--linea);border-radius:10px;margin:0 0 12px;padding:10px 12px}
+.controles legend{font-weight:750;padding:0 4px}
+.botonera{display:flex;flex-wrap:wrap;gap:7px}
+.botonera button,.recorrido button,.fila button,.reto button{min-height:44px;border:2px solid #9fb6be;background:#fff;border-radius:9px;padding:6px 12px;color:var(--tinta);font-weight:650}
+.botonera button[aria-pressed=true]{background:#155b77;border-color:#155b77;color:#fff}
+.prediccion{margin:4px 0 12px}
+.fila{display:flex;gap:8px;margin-top:4px}
+.fila input{width:7rem;min-height:44px;border:2px solid #9fb6be;border-radius:9px;padding:6px 10px}
+.recorrido{display:flex;gap:8px}
+.descripcion{min-height:3.2em;background:#ecf5f5;border-left:5px solid #166e84;border-radius:8px;padding:10px 12px;margin:12px 0 6px}
+.progreso,.nota{color:var(--suave);font-size:.93rem}
+.feedback{font-weight:650;margin:6px 0 0}
+.feedback.bien{color:#166534}
+.feedback.revisar{color:#9a3412}
+.opciones{display:grid;gap:6px;margin:10px 0}
+details{border:1px solid var(--linea);border-radius:9px;padding:10px 12px}
+summary{font-weight:700;cursor:pointer}
+input[type=range]{width:100%;min-height:44px}
+.seg{display:block;margin:6px 0}
+.muestra{display:inline-block;width:26px;height:0;vertical-align:middle;margin:0 4px}
+.m-altura{border-top:4px solid var(--altura)}
+.m-arista{border-top:4px dashed var(--arista)}
+.m-cara{border-top:4px dotted var(--cara)}
+.reto label{display:block;margin:4px 0}
+.pie{background:#12394d;color:#d8e8eb;padding:18px 0;font-size:.85rem;margin-top:10px}
+.pie a{color:#cfe8f2}
+@media (max-width:820px){.dos{grid-template-columns:1fr}.lienzo-wrap canvas{height:300px}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.oculto{color:#9a3412;font-weight:650;font-size:.93rem;min-height:1.2em;margin:0}
+[data-webgl=no] .dos{grid-template-columns:1fr}

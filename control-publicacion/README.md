@@ -1,5 +1,21 @@
 # P4.5.4-C: control de publicación de recursos visuales
 
+## Reconciliación técnica de `main` (29-12-2026)
+
+El manifiesto se fijó en `eafb28c`. Las subidas posteriores del 11 y el 12 de octubre de 2026 (`ff8cd8f` a `7e68436`) cambiaron siete archivos registrados y añadieron cinco sin registrar: tres hojas de estilo y dos ilustraciones de fondo. Por eso `verificar_publicacion.py` daba `control_tecnico: FAIL` en `main`.
+
+`reconciliacion_main_7e68436.json` documenta cada archivo:
+- huella declarada;
+- último commit en que coincidía;
+- commits posteriores;
+- huella desplegada.
+
+El manifiesto registra ahora los bytes desplegados. Se revisó que esos cambios no añaden dependencias externas.
+
+Las dos ilustraciones se inscriben como PVC-17 y PVC-18 (ACTIVA, autorización NO_RECIBIDA): su autoría, procedencia y licencia no constan en el repositorio. PVC-17 lleva además una observación didáctica para la revisión de historia/filología. `creditos-visuales.html` se actualiza para que su inventario coincida con el registro.
+
+**Registrar una huella no es aprobar.** El control técnico pasa a PASS, pero el control documental y la publicación definitiva siguen en NO_GO hasta que haya actas humanas.
+
 ## Revisión selectiva de cotas y escalas (11-10-2026)
 
 Esta ampliación parte del `main` integrado `02815652f727c58479d25d00d1376ba18d24fb5a`, que incluye la corrección del taller del escriba. Los antecedentes de la sección siguiente conservan sus fechas y su línea base original.
