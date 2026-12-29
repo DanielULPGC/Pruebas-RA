@@ -110,6 +110,20 @@
       "decision": "EXCLUIDA",
       "justificacion": "Se conserva la exclusión previa; no se añaden cotas ni escala.",
       "revision_humana": "PENDIENTE"
+    },
+    {
+      "archivo": "desarrollo-cubo-5cm.svg",
+      "sha256": "3ea84b8dc686e505bba65f5ef00151a95dc79b9dc6baba782298124994d739af",
+      "decision": "PLANTILLA_FISICA_5_CM",
+      "justificacion": "Plantilla del laboratorio 3D (H5): seis caras de 50 × 50 mm con pestañas y rotulación A–F; verificar impresión al 100 % con la regla de control.",
+      "revision_humana": "PENDIENTE"
+    },
+    {
+      "archivo": "fuentes/kelly_2026_A26_psi_186_granero.png",
+      "sha256": "8b1f8647f64026ede83d2c0b2926c6e0e7a4363dd4c8923ce0e80cb2f4dcc2af",
+      "decision": "SIN_ESCALA_METRICA",
+      "justificacion": "Recorte de una edición científica de un diagrama antiguo; sin escala métrica.",
+      "revision_humana": "PENDIENTE"
     }
   ],
   "modelos": [

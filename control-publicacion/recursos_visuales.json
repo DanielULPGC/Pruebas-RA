@@ -262,6 +262,42 @@
       "autorizacion_publicacion": "NO_RECIBIDA",
       "publicamente_presente_en_main": true,
       "referencias_activas": []
+    },
+    {
+      "id": "PVC-15",
+      "archivo": "desarrollo-cubo-5cm.svg",
+      "sha256": "3ea84b8dc686e505bba65f5ef00151a95dc79b9dc6baba782298124994d739af",
+      "ids_heredados": [
+        "P4.4-H4 generar_plantilla_cubo_5cm.py"
+      ],
+      "uso": "ACTIVA",
+      "dictamen_tecnico": "CANDIDATA_A_REVISION_HUMANA",
+      "naturaleza": "ESQUEMA_O_FICHA_CONTEMPORANEA_SVG",
+      "procedencia": "Plantilla recortable de 5 cm con pestañas y caras A-F, generada de forma determinista por el proyecto (P4.4-H4); no incorpora imágenes de terceros",
+      "autor_humano_acreditado": null,
+      "evidencia_licencia_o_permiso": null,
+      "autorizacion_publicacion": "NO_RECIBIDA",
+      "publicamente_presente_en_main": false,
+      "referencias_activas": [
+        "laboratorio-3d.html"
+      ]
+    },
+    {
+      "id": "PVC-16",
+      "archivo": "fuentes/kelly_2026_A26_psi_186_granero.png",
+      "sha256": "8b1f8647f64026ede83d2c0b2926c6e0e7a4363dd4c8923ce0e80cb2f4dcc2af",
+      "ids_heredados": [],
+      "uso": "ACTIVA",
+      "dictamen_tecnico": "CANDIDATA_A_REVISION_HUMANA",
+      "naturaleza": "RECORTE_DE_EDICION_CIENTIFICA_CC_BY",
+      "procedencia": "Recorte de la fig. A.26 de Kelly, T. (2026), Historia Mathematica 75, 103248, https://doi.org/10.1016/j.hm.2026.103248 (licencia CC BY 4.0); edición del diagrama de PSI III 186, no fotografía del papiro",
+      "autor_humano_acreditado": "Kelly, T. (edición científica del diagrama)",
+      "evidencia_licencia_o_permiso": "CC BY 4.0 declarada en la primera página del artículo",
+      "autorizacion_publicacion": "NO_RECIBIDA",
+      "publicamente_presente_en_main": false,
+      "referencias_activas": [
+        "granero-ra.html"
+      ]
     }
   ]
 }

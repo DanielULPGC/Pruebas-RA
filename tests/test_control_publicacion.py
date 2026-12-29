@@ -21,7 +21,7 @@ class PublicationTests(unittest.TestCase):
         result = gate.inspect(self.root)
         self.assertEqual(result['control_tecnico'],'PASS')
         self.assertEqual(result['publicacion_definitiva'],'NO_GO')
-        self.assertEqual((result['recursos'],result['activos'],result['excluidos_presentes']),(14,10,4))
+        self.assertEqual((result['recursos'],result['activos'],result['excluidos_presentes']),(16,12,4))  # integración H5-H6: PVC-15 y PVC-16
     def test_modified_image_invalidates_identity(self):
         p=self.root/'ilustraciones/tronco_piramide_didactica.svg'
         p.write_text(p.read_text()+'\n')
