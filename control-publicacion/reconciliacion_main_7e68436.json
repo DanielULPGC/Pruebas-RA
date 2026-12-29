@@ -1,0 +1,171 @@
+{
+  "base_commit": "7e68436ad2a5bde27fe6fb1bc99a2f79d18aad00",
+  "manifiesto_fijado_en": "eafb28c",
+  "fecha": "2026-12-29",
+  "nota": "Reconciliación técnica: se registran en el manifiesto las huellas de los bytes desplegados en main tras eafb28c (subidas del 11 y 12-10-2026, «Add files via upload»). Registrar una huella identifica los bytes; no equivale a aprobarlos. Las revisiones humanas y las actas siguen pendientes.",
+  "registros": [
+    {
+      "archivo": "historia-geometria.html",
+      "sha256_declarado": "ab4c424a3935bb9f83128234a8d5c1296d867e8e3cafab742429140f59d60fa7",
+      "ultimo_commit_coincidente": "3ab0902",
+      "commits_posteriores": [
+        "ff8cd8f",
+        "cb0face",
+        "143214d",
+        "1c4bd05",
+        "a08b57b"
+      ],
+      "sha256_main_7e68436": "a2483bad478cf44bdfa16579d3ad37c00d63cdab82dffb14f65ca8b643f0704b",
+      "sha256_rama": "a2483bad478cf44bdfa16579d3ad37c00d63cdab82dffb14f65ca8b643f0704b",
+      "estado": "POSTERIOR_AL_MANIFIESTO",
+      "nota": ""
+    },
+    {
+      "archivo": "historia-geometria.mjs",
+      "sha256_declarado": "f649d618143a0fe3b5cf54a600e6da5348d097caa7fdd560d3279928e4410331",
+      "ultimo_commit_coincidente": "95f443a",
+      "commits_posteriores": [
+        "143214d"
+      ],
+      "sha256_main_7e68436": "a2402c4cdbceb984f02923e90b0a7195f337454f81d33b8cdadd8107bd7aa46b",
+      "sha256_rama": "a2402c4cdbceb984f02923e90b0a7195f337454f81d33b8cdadd8107bd7aa46b",
+      "estado": "POSTERIOR_AL_MANIFIESTO",
+      "nota": ""
+    },
+    {
+      "archivo": "historia.html",
+      "sha256_declarado": "7c5a7da1e690316fc2f2876f496215dc220823f4a637174cda282dcdab960d48",
+      "ultimo_commit_coincidente": "6c9425e",
+      "commits_posteriores": [
+        "a08b57b"
+      ],
+      "sha256_main_7e68436": "f10af015248762c26eb319b34493e7e00e8b76787344e5a07c35787444b350fb",
+      "sha256_rama": "f10af015248762c26eb319b34493e7e00e8b76787344e5a07c35787444b350fb",
+      "estado": "POSTERIOR_AL_MANIFIESTO",
+      "nota": ""
+    },
+    {
+      "archivo": "index.html",
+      "sha256_declarado": "3c766c9a677fde7e869c13ff34da476c30ad9a424423774234cfaadc5c8bcfd2",
+      "ultimo_commit_coincidente": "eafb28c",
+      "commits_posteriores": [
+        "1b4b726",
+        "7e68436"
+      ],
+      "sha256_main_7e68436": "9e29e339f0163ee7e771748131913e5d39880243b804622982db3cdd36d802c3",
+      "sha256_rama": "9f93621fc5cc9e41245919163abd96c0fe3d102849aeb70d689fbd4b984a6af2",
+      "estado": "POSTERIOR_AL_MANIFIESTO",
+      "nota": "Además modificado en esta rama (enlaces H5/H6)."
+    },
+    {
+      "archivo": "piramides-historia.html",
+      "sha256_declarado": "74fe4fa7bf81b910e48e5a6382dcdf8efde4836027c6e1498665134834884b68",
+      "ultimo_commit_coincidente": "3ab0902",
+      "commits_posteriores": [
+        "a08b57b",
+        "fa7ba21",
+        "848bc4c",
+        "7145c57",
+        "7e68436"
+      ],
+      "sha256_main_7e68436": "1fec2c38698938c65f576222d78934bf9c8c35211a2b9941c89cada1d4dd225a",
+      "sha256_rama": "1fec2c38698938c65f576222d78934bf9c8c35211a2b9941c89cada1d4dd225a",
+      "estado": "POSTERIOR_AL_MANIFIESTO",
+      "nota": ""
+    },
+    {
+      "archivo": "piramides-historia.mjs",
+      "sha256_declarado": "aa48a556ed1801925364e18d1cb813b91d101b8dd4fc1eb78400b76b5c135f9f",
+      "ultimo_commit_coincidente": "b565640",
+      "commits_posteriores": [
+        "a08b57b",
+        "fa7ba21",
+        "848bc4c",
+        "7145c57"
+      ],
+      "sha256_main_7e68436": "64f7b3bdcdb0f9d7527e3eff392390ee198843d3a11c0507475f621a1a10d6d3",
+      "sha256_rama": "64f7b3bdcdb0f9d7527e3eff392390ee198843d3a11c0507475f621a1a10d6d3",
+      "estado": "POSTERIOR_AL_MANIFIESTO",
+      "nota": ""
+    },
+    {
+      "archivo": "portada-candidata.html",
+      "sha256_declarado": "3c766c9a677fde7e869c13ff34da476c30ad9a424423774234cfaadc5c8bcfd2",
+      "ultimo_commit_coincidente": "eafb28c",
+      "commits_posteriores": [
+        "1b4b726",
+        "7e68436"
+      ],
+      "sha256_main_7e68436": "9e29e339f0163ee7e771748131913e5d39880243b804622982db3cdd36d802c3",
+      "sha256_rama": "9e29e339f0163ee7e771748131913e5d39880243b804622982db3cdd36d802c3",
+      "estado": "POSTERIOR_AL_MANIFIESTO",
+      "nota": ""
+    },
+    {
+      "archivo": "historia-coherencia.css",
+      "sha256_declarado": null,
+      "ultimo_commit_coincidente": null,
+      "commits_posteriores": [
+        "a08b57b",
+        "fa7ba21",
+        "848bc4c",
+        "7145c57"
+      ],
+      "sha256_main_7e68436": "b2843b56cd19febff401c32a06433d5b35799b244f3a1b41bcebf2a5c4235064",
+      "sha256_rama": "b2843b56cd19febff401c32a06433d5b35799b244f3a1b41bcebf2a5c4235064",
+      "estado": "AUSENTE_DEL_MANIFIESTO",
+      "nota": ""
+    },
+    {
+      "archivo": "historia-fondo.css",
+      "sha256_declarado": null,
+      "ultimo_commit_coincidente": null,
+      "commits_posteriores": [
+        "1b4b726"
+      ],
+      "sha256_main_7e68436": "6bd9ce08f4939e57c7afae0d4bac002e93b73998ed09c73e24f07097e53aec7e",
+      "sha256_rama": "6bd9ce08f4939e57c7afae0d4bac002e93b73998ed09c73e24f07097e53aec7e",
+      "estado": "AUSENTE_DEL_MANIFIESTO",
+      "nota": ""
+    },
+    {
+      "archivo": "taller-fondo.css",
+      "sha256_declarado": null,
+      "ultimo_commit_coincidente": null,
+      "commits_posteriores": [
+        "ff8cd8f",
+        "cb0face",
+        "143214d",
+        "1c4bd05"
+      ],
+      "sha256_main_7e68436": "26cce082f6d5dc6beea73d3b12375effebd8ec99a210121bf9b6fde64f0b297d",
+      "sha256_rama": "26cce082f6d5dc6beea73d3b12375effebd8ec99a210121bf9b6fde64f0b297d",
+      "estado": "AUSENTE_DEL_MANIFIESTO",
+      "nota": ""
+    },
+    {
+      "archivo": "historia-fondo-panorama-r8.png",
+      "sha256_declarado": null,
+      "ultimo_commit_coincidente": null,
+      "commits_posteriores": [
+        "1b4b726"
+      ],
+      "sha256_main_7e68436": "5c6f028da62bb21922b380e2f2adec0c9a382d62c48da7a2f69e6cf848a77cbd",
+      "sha256_rama": "5c6f028da62bb21922b380e2f2adec0c9a382d62c48da7a2f69e6cf848a77cbd",
+      "estado": "AUSENTE_DEL_MANIFIESTO",
+      "nota": ""
+    },
+    {
+      "archivo": "taller-fondo-color-r4.png",
+      "sha256_declarado": null,
+      "ultimo_commit_coincidente": null,
+      "commits_posteriores": [
+        "ff8cd8f"
+      ],
+      "sha256_main_7e68436": "150253625ed64d475aad3be61011c1a607f0e662a00c0b1d99b29d16477ef1eb",
+      "sha256_rama": "150253625ed64d475aad3be61011c1a607f0e662a00c0b1d99b29d16477ef1eb",
+      "estado": "AUSENTE_DEL_MANIFIESTO",
+      "nota": ""
+    }
+  ]
+}

@@ -25,12 +25,12 @@ La integración es aditiva: no modifica ningún archivo de actividad existente.
 - `scripts/verificar_escalas.py`: se admite la clase `PLANTILLA_FISICA_5_CM` solo para `desarrollo-cubo-5cm.svg`. Sin este cambio, el control obligaría a clasificar como «sin escala métrica» una plantilla física de 5 cm.
 - `MANIFIESTO_PUBLICACION.json`: se añaden los archivos nuevos y se actualiza la huella de los cinco archivos de control modificados.
 
-## Incidencias previas de `main` (no corregidas aquí)
+## Incidencias previas de `main` (reconciliadas en un segundo commit)
 El control propio `scripts/verificar_publicacion.py` ya daba `control_tecnico: FAIL` en `main` antes de esta integración:
 - No están en el manifiesto ni en el inventario visual: `historia-coherencia.css`, `historia-fondo.css`, `taller-fondo.css`, `historia-fondo-panorama-r8.png` y `taller-fondo-color-r4.png`.
 - La huella del manifiesto no coincide con `historia-geometria.html`, `historia-geometria.mjs`, `historia.html`, `index.html`, `piramides-historia.html`, `piramides-historia.mjs` y `portada-candidata.html`.
 
-Para no dar por buenos cambios sin revisar, esta rama conserva las huellas antiguas de esos archivos. En consecuencia, la entrada de `index.html` sigue sin coincidir: su modificación se suma a la ya existente. Reconciliar el manifiesto exige una decisión humana sobre esos cambios.
+Para no dar por buenos cambios sin revisar, esta rama conserva las huellas antiguas de esos archivos. En consecuencia, la entrada de `index.html` sigue sin coincidir: su modificación se suma a la ya existente. **Actualización (29/12/2026):** se hizo después la reconciliación técnica, documentada en `reconciliacion_main_7e68436.json` y en `README.md`. Las huellas del manifiesto corresponden ahora a los bytes desplegados. Las ilustraciones de fondo quedan registradas como PVC-17 y PVC-18, pendientes de acta. Ahora `control_tecnico` da PASS, y el control documental sigue en NO_GO.
 
 ## Estado
 - P5: NO_GO.

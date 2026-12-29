@@ -21,7 +21,7 @@ class PublicationTests(unittest.TestCase):
         result = gate.inspect(self.root)
         self.assertEqual(result['control_tecnico'],'PASS')
         self.assertEqual(result['publicacion_definitiva'],'NO_GO')
-        self.assertEqual((result['recursos'],result['activos'],result['excluidos_presentes']),(16,12,4))  # integración H5-H6: PVC-15 y PVC-16
+        self.assertEqual((result['recursos'],result['activos'],result['excluidos_presentes']),(18,14,4))  # integración H5-H6 (PVC-15, PVC-16) y reconciliación de main (PVC-17, PVC-18)
     def test_modified_image_invalidates_identity(self):
         p=self.root/'ilustraciones/tronco_piramide_didactica.svg'
         p.write_text(p.read_text()+'\n')
@@ -57,7 +57,7 @@ class PublicationTests(unittest.TestCase):
         result=gate.inspect(self.root,{'actas':[self.synthetic_act()]})
         self.assertEqual(result['control_tecnico'],'PASS')
         self.assertEqual(result['publicacion_definitiva'],'NO_GO')
-        self.assertEqual(len(result['pendientes_publicacion']),13)
+        self.assertEqual(len(result['pendientes_publicacion']),17)  # 14 activas + 4 excluidas - 1 acta sintética
     def test_duplicate_act_is_rejected(self):
         act={'archivo':'desarrollo-cubo.svg'}
         self.assertTrue(any('duplicadas' in x for x in gate.inspect(self.root,{'actas':[act,copy.deepcopy(act)]})['errores_tecnicos']))

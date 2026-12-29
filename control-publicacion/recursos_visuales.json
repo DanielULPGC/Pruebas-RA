@@ -298,6 +298,41 @@
       "referencias_activas": [
         "granero-ra.html"
       ]
+    },
+    {
+      "id": "PVC-17",
+      "archivo": "historia-fondo-panorama-r8.png",
+      "sha256": "5c6f028da62bb21922b380e2f2adec0c9a382d62c48da7a2f69e6cf848a77cbd",
+      "ids_heredados": [],
+      "uso": "ACTIVA",
+      "dictamen_tecnico": "CANDIDATA_A_REVISION_HUMANA",
+      "naturaleza": "ILUSTRACION_DECORATIVA_RASTER",
+      "procedencia": "Procedencia, autoría y licencia no documentadas en el repositorio; subida a main el 12-10-2026 (commit 1b4b726) («Add files via upload») tras fijarse el manifiesto. Aspecto de ilustración digital; confirmar si es de elaboración propia, generada con IA o de terceros antes de cualquier autorización.",
+      "autor_humano_acreditado": null,
+      "evidencia_licencia_o_permiso": null,
+      "autorizacion_publicacion": "NO_RECIBIDA",
+      "publicamente_presente_en_main": true,
+      "referencias_activas": [
+        "historia-fondo.css"
+      ],
+      "observacion_didactica": "Paisaje de pirámides con palmeras y lago junto a útiles de escriba: refuerza la asociación «Egipto = pirámides», ajena a los papiros griegos del Egipto romano que trabaja la sección. Revisar en historia/filología."
+    },
+    {
+      "id": "PVC-18",
+      "archivo": "taller-fondo-color-r4.png",
+      "sha256": "150253625ed64d475aad3be61011c1a607f0e662a00c0b1d99b29d16477ef1eb",
+      "ids_heredados": [],
+      "uso": "ACTIVA",
+      "dictamen_tecnico": "CANDIDATA_A_REVISION_HUMANA",
+      "naturaleza": "ILUSTRACION_DECORATIVA_RASTER",
+      "procedencia": "Procedencia, autoría y licencia no documentadas en el repositorio; subida a main el 11-10-2026 (commit ff8cd8f) («Add files via upload») tras fijarse el manifiesto. Aspecto de ilustración digital; confirmar si es de elaboración propia, generada con IA o de terceros antes de cualquier autorización.",
+      "autor_humano_acreditado": null,
+      "evidencia_licencia_o_permiso": null,
+      "autorizacion_publicacion": "NO_RECIBIDA",
+      "publicamente_presente_en_main": true,
+      "referencias_activas": [
+        "historia-geometria.html"
+      ]
     }
   ]
 }
